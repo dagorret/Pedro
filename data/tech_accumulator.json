@@ -588,5 +588,580 @@
         "title": "Data centers are getting their own natural gas power plants",
         "source": "https://www.technologyreview.com/feed/",
         "cat": "Technology"
+    },
+    {
+        "title": "You are unable to access techcrunch.com",
+        "source": "https://techcrunch.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Draining peatlands is responsible for a few percent of our global warming",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Google search alternative Kagi launches Gmail rival",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Backblaze explains why it's sharing customer information with advertisers",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Etsy clarifies AI terms after seller backlash",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "5 charging mistakes that could ruin your phone's battery life",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "The pros and cons of using mechanical vs. membrane keyboards",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "How long is a new smart TV actually supposed to last?",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Are Intel Arc GPUs still worth buying in 2026?",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "11 handy ways you can reuse your old iPad",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Why you should consider using your old phone as a smart home remote",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Your iPhone's camera can do a lot more than take pictures",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Common reasons your Apple AirTag will randomly beep",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "How to get warnings about speed cameras in Android Auto",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "The important iCloud security settings you should be using",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "The risks of using alcohol wipes on your laptop screen",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "How far can you track a Samsung SmartTag?",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "These budget-friendly security cameras don't have a monthly subscription fee",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "En Noruega, la importancia de la vida personal es tan grande que salir de trabajar a las 3 es la norma, así que la Generación Z ya sueña con la semana de 4 días",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Un ferretero, sobre el frío en casa: 'Recomiendo abrir el cajón de la persiana y pegar una tira de aislamiento térmico'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Susanna Heiskanen, experta en limpieza sueca: 'En Suecia quedamos para limpiar y ordenar con amigos o vecinos. Nunca lo hacemos solos'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Margarita, albañila con 8 años de experiencia: 'Dejé la administración y ahora gano 33.000 € al año en la construcción'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Las freidoras de aire emiten hasta 100 veces menos compuestos volátiles que otros métodos, según un estudio",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Confucio, filósofo chino: “Tenemos dos vidas y la segunda empieza cuando nos damos cuenta de que solo tenemos una”",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Andreu García, biólogo experto en plagas: “Las cucarachas se están haciendo resistentes a los insecticidas y están desarrollando métodos para combatir nuestros intentos de erradicación”",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Francia sufre el ataque de hackers en una filial de La Poste: roban los datos de 22 millones de personas",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Javier Dasí, ingeniero: 'Con una batería podemos ahorrar luz, la cargas a 3 céntimos y la descargas cuando cueste 20'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Iker, ingeniero español trabajando en Suiza: 'Decidí irme de España y cobraba 50.000 € al año; el ahorro que puedo tener es mayor al que tenía allí'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Un ingeniero químico muestra cómo limpiar el inodoro de forma correcta: “Te voy a mostrar lo que he aprendido sobre cómo limpiar correctamente el inodoro”",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "La reflexión de Albert Einstein sobre las personas independientes: 'La monotonía y la soledad de una vida tranquila estimulan la mente creativa'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "La Ley de Propiedad Horizontal lo confirma: si un vecino o la comunidad deciden instalar cámaras en zonas comunes, puedes apelar al artículo 17.3",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Lara Ferreiro, psicóloga: 'Cuando Pedro Sánchez recuerda a su abuelo está mostrando qué significado tiene esa relación para él. Los modelos familiares pueden convertirse en referencias fundamentales'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "El SEPE concederá a partir de 2027 el subsidio por desempleo a los trabajadores si acreditan rentas inferiores a 964 euros brutos mensuales",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "BMW explains why it’s skipping CarPlay Ultra",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Indie App Spotlight: ‘Misma’ is a gamified savings app that helps you reach your goals",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Telegram issues security warning to iPhone users running older iOS versions",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "WhatsApp announces travel eSIMs, tests view-once texts and a cleaner interface",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Apple claims six of China’s 10 bestselling smartphones during Singles’ Day",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "MacWhisper now remembers speakers’ voices across recordings",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Resident Evil 4 VR just got a major price cut thanks to this Meta Quest 3S Black Friday bundle — pick it up before it's gone",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Calling all Honkai: Star Rail fans — these limited edition mobile accessories just hit record low prices",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Galaxy S25 Ultra could disappear from US shelves after Samsung loses patent battle",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "'Is this the cutest phone charger ever?' — this colorful and compact charging brick is one happy chappy",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "The new Beats 360 headphones just had a $100 Black Friday price drop to beat Sony's flagship deal",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "You can upgrade your old smart TV for just $30 this Black Friday",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Talk about a deal—Garmin's Fenix 8 is a fantastically overpowered watch with a fantastic Black Friday price drop",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Meta Quest 3S bundle with XBOX: this Black Friday deal feels like leftover Thanksgiving food—nothing but delicious",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Don’t know which Kindle to buy this Black Friday? Two of Amazon’s cheapest models compared to get you reading",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Bookworms, assemble! Amazon’s best budget Kindle is even cheaper this Black Friday",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Black Friday cut prices on Nothing Phone 4a Pro, Headphone 1—don't think you'll break the bank on this pair",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Quantum: 'Five years, that's all we got…'",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Unkernel and Trynix just transported computing to 2035",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Smartphone shipments face another bleak year before modest 2028 comeback",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Bill for Birmingham's Oracle debacle reaches £128M",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "UK government rejects national consultation on AI datacenters",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Lloyds and Bank of Scotland apps fall over on payday",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "AI boom leaves network operators waiting up to 18 months for kit",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Royal Navy orders £142M in minehunting drones from US supplier",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Support team put in an emergency order for vodka – lots of vodka – to bring PCs back online",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "AWS adds virtual iPhones to its cloud",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Report links Alice Huang to Chinese firms with smuggled Nvidia chips",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Hackers reportedly breach key US Air Force cloud platform",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Jensen Huang returns, but controversies keep growing around Nvidia",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Wireless networking chip startup Altair nabs $100M investment",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Report sheds light on China ties of some US-based Nvidia partners",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Your AI agents can be fully authorized and still do damage",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "New York bans AI toys amid concern after stuffed animals going rogue",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Voice AI startup ElevenLabs reportedly seeking new funding at $33B valuation",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "US intelligence agencies reportedly brief Congress about Alice Huang",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "FCC clears SpaceX to put up to 1 million Starmind data centers in space",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Attacker used 1Password employee’s GitHub account to copy customer records",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "AI infrastructure stocks continue their slide, but Anthropic closes higher",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Three insights you may have missed from theCUBE’s coverage of the Fully Connected event",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "I Don’t Trust Visual Recordings Anymore. But One Day I Will Again",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Community-Focused Academic Brings AI Tools to Colorado Farmers",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Build a Personal Brand to Help Employers Find You",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "AI Is Giving Optical Computing Another Shot",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Understand How Satellite Links Shape IoT Device Design and Testing",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Advanced Metrology for Defect Detection, Tool Health, and Semiconductor Yield Enhancement",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "How Microcredentials Can Help Engineers Build Trustworthy AI",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Our 2027 Innovators Under 35 competition is now open",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "How cutting-edge prosthetics can help probe the human mind",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Download: Better bionic hands and AI’s natural-gas boom",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "The next generation of bionic hands is here—and they can feel",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "How data centers are driving a US natural-gas boom",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Download: AI swamping open records, and firefighting for permafrost",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "AI is straining America’s open records systems",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Download: AI’s gas power boom and a consciousness reality check",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Data centers are getting their own natural gas power plants",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
     }
 ]
