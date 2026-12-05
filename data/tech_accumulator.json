@@ -1,1 +1,747 @@
-[]
+[
+    {
+        "title": "You are unable to access techcrunch.com",
+        "source": "https://techcrunch.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Jensen Huang’s Testimony Was an Embarrassment",
+        "source": "https://www.wired.com/feed/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Uncrustables Is the Nvidia of Snacks",
+        "source": "https://www.wired.com/feed/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+        "source": "https://www.wired.com/feed/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
+        "source": "https://www.wired.com/feed/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "AI Kids Toys Are Close to Extinction This Christmas",
+        "source": "https://www.wired.com/feed/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
+        "source": "https://www.wired.com/feed/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+        "source": "https://www.wired.com/feed/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+        "source": "https://www.wired.com/feed/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Chrome will stop trusting popular HTTPS certificates in March",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Ars Live: How to make sure AI benefits society",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "The European Space Agency is seeking its own human spaceflight program",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Research roundup: 6 cool science stories we almost missed",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "An unprecedented El Niño is making a bad climate situation worse",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "The NSA's six steps to prepare for post-quantum cryptography",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+        "source": "https://feeds.arstechnica.com/arstechnica/index",
+        "cat": "Technology"
+    },
+    {
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "What broke when I enabled PQC for Git and SSH",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Tinybrowser: A browser running directly in the browser",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Claude still falls for old jailbreak exploits",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+        "source": "https://news.ycombinator.com/rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Paramount sued for allegedly failing to protect employees from a data breach",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "US teens, and only teens, can have a 'Following' feed as a default on Instagram",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "NYC bans the fastest class of e-bikes",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Boox Picco just might be the no-frills tiny ereader of my dreams",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Meta opens up WhatsApp group chats to third-party EU message apps",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Sony will now let you pre-order a refurbished PlayStation 5",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "Meta won't rule out a phone-like device for Muse AI",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "YouTube TV's base plan now costs $90 per month after the latest price hike",
+        "source": "https://www.engadget.com/rss.xml",
+        "cat": "Technology"
+    },
+    {
+        "title": "China da un paso de gigante en la historia de la aviación comercial y COMAC estrena su primer avión de pasajeros eléctrico con tripulación",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Paz Herrera ganó 1.310.000 euros en “Pasapalabra” en 2014 y Hacienda se llevó un 54%: “No nos damos cuenta de todo lo que tenemos de manera gratuita, gracias a los impuestos”",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Jesús, camionero español en EEUU: 'Trabajo de lunes a domingo y cada día que pasa duermo en un estado diferente'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "La carretera recta más larga del mundo es todo un reto mental: 240 km sin curvas, en pleno desierto y con tráfico de camiones",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Pilar Rubio, a sus 48 años: “Me suelo levantar a las 6:30 o 7, preparo a los niños para el cole, y después de dejarles tengo unas horas para organizarme: poder entrenar, formarme, estudiar, ir a trabajar”",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Miriam Villalba, catalana viviendo en Australia: “No creo que en Cataluña pudiera llegar a ganar el mismo sueldo haciendo el mismo trabajo”",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Broncano ironiza sobre el futuro de 'La Revuelta' y RTVE: “La TV pública es independiente del Gobierno, como se va a ver en los próximos meses”",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Teresa Barea, notaria: 'La donación de dinero de padres a hijos es completamente neutra en el IRPF'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Abogados y notarios coinciden: “Al hacer testamento es un acierto dejar bienes concretos a cada hijo y la vivienda solo a uno”",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "El BOE confirma el adiós a las latas de mejillones, berberechos y sardinas de siempre: la nueva norma que ya está en vigor en España",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Entró en vigor: el Gobierno cambia las normas y, a partir de ahora, prohíbe una combinación de luces de los semáforos para dar prioridad a los peatones frente a los conductores",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Marions Falomi, española viviendo en EEUU: 'Hay gente que no puede ir a nuestros países a visitar a nuestros familiares por cuestiones de visa'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "La Ley de Propiedad Horizontal lo aclara: ¿se puede poner decoración navideña en la puerta de casa?",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Martín, hijo de Casillas y Sara Carbonero: “Mi padre siempre me dice que tengo que tener humildad, que es lo más importante”",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "José, capitán de barco: 'Llevo seis años viviendo en una furgoneta en Ibiza. Tengo buenos ingresos, pero no puedo permitirme el alquiler de una vivienda, que ronda los 2.500 euros al mes'",
+        "source": "http://feeds.weblogssl.com/genbeta",
+        "cat": "Technology"
+    },
+    {
+        "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Three new Apple Home Collection accessories now available to order",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Grok Bot adding Apple Health integration in latest update",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "CarPlay gains a new app in an uncommon category",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "HomeKit Weekly: SwitchBot’s Permanent Outdoor Lights bring Matter and real white LEDs to the outside of your house",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "iOS 27.3: New features, release date, more",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "AirPods Pro 4: Four new features coming next year",
+        "source": "https://9to5mac.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Something's missing—Users buying Pixel 11s are getting nothing but air and empty promises",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Meta believes Muse AI is enough to warrant the return of its smartphone ambitions",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Desperate to find your Spotify Wrapped Audio Twin? This website helps you uncover their identity, and it's like the perfect matchmaker",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Pixel's tap to share is finally coming to Samsung, Xiaomi, Oppo, and more, making it a proper Android AirDrop alternative",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Samsung Galaxy S27 price leak suggests another expensive year for Android phones",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Justin Bieber is stepping into audio tech with his new, cheap $25 wired earbuds — and he's throwing Bluetooth speakers in the mix",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "The company behind Genshin Impact just launched a new game, and it's like free Animal Crossing for your phone",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "YouTube TV is getting another price hike, and $90 a month is getting ridiculous",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "IDC casts grim outlook on 2027 for phones, and Android prices might take a major hit",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Motorola Razr Flex leak reveals two new colors and a mystery button",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Android 17 beta makes Pixel 11 Pro HiLight look interesting with 'priority' notifications leak",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "New Backbone Neo PlayStation Edition updates one of the best Android game controllers — and adds a Steam Link rivalling PC remote play feature",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Samsung Galaxy S27 Ultra will feature an upgraded privacy display, leak claims",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Xiaomi 18 revealed with camera specs to match the Pro, minus the rear screen",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Motorola might be the only brand that really understands clamshells — and this special edition Razr 70 proves it",
+        "source": "https://www.androidcentral.com/feed",
+        "cat": "Technology"
+    },
+    {
+        "title": "Attackers batter open source medical record system a day after bugs disclosed",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Microsoft updates Teams with unexpected meeting avoidance feature",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Your coding agents are burying you in pull requests. Now what?",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Good news, everyone! Fortnite on Linux is in beta",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "AI-wielding crooks help themselves to DoorDash user data",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "NASA contractor's $2,000 lunar rover wheel deal could buy him ten years",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "Microsoft techie recreates 365 companion apps destined for the Redmond scrapheap",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "NHS England faces tax bill over IR35 failings involving 4,500 contractors",
+        "source": "https://www.theregister.com/headlines.rss",
+        "cat": "Technology"
+    },
+    {
+        "title": "TSMC to invest $100B more in US chip infrastructure",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "F5 to acquire AI agent security specialist Zenity for $700M",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "AWS re:Invent takeaways: Provable security could unlock enterprise agents",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Agentic coding outruns the processes meant to govern it",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Cloud cost management turns into a GPU capacity problem",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "HPE’s message from Discover Barcelona: The network now leads",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "How AI and emerging applications are reshaping enterprise software procurement: Inside the AWS Marketplace Series",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "AWS reinvents the cloud for its newest customers: AI agents",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Tough day for Jensen Huang as senators grill him over affair with alleged Chinese spy",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "AI cloud provider Baseten raises $3B more in funding",
+        "source": "https://siliconangle.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "I Don’t Trust Visual Recordings Anymore. But One Day I Will Again",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Community-Focused Academic Brings AI Tools to Colorado Farmers",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "Build a Personal Brand to Help Employers Find You",
+        "source": "https://spectrum.ieee.org/rss/fulltext",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Rethinking governance for AI at scale",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Building for two complementary modes of AI work",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Download: A renewables power couple and encryption alarm bells",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "How renewables can work together for cheaper power",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    },
+    {
+        "title": "Building the next cognitive network",
+        "source": "https://www.technologyreview.com/feed/",
+        "cat": "Technology"
+    }
+]
